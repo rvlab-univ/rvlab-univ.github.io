@@ -57,7 +57,8 @@ const hasDetections = slides.some((s) => s.detections.length);
 			{
 				slides.map((s, i) => (
 					<div class="slide" data-slide={i} hidden={i > 0} style={`--ar:${s.image.width}/${s.image.height}`}>
-						{/* 사진 비율이 4:3이 아니면 남는 칸을 같은 사진을 흐리게 깔아 채운다 (같은 주소라 한 번만 받음) */}
+						{/* 사진 비율이 4:3이 아니면 남는 칸을 같은 사진을 흐리게 깔아 채운다 (같은 주소라 한 번만 받음).
+						    첫 사진은 첫 화면의 가장 큰 그림이라 먼저 받는다 (fetchpriority) */}
 						<Image
 							class="fill"
 							src={s.image}
@@ -65,6 +66,7 @@ const hasDetections = slides.some((s) => s.detections.length);
 							widths={[640, 960, 1280]}
 							sizes="(max-width: 760px) 100vw, 640px"
 							loading={i === 0 ? 'eager' : 'lazy'}
+							fetchpriority={i === 0 ? 'high' : undefined}
 						/>
 						<div class="inner">
 							<Image
@@ -73,6 +75,7 @@ const hasDetections = slides.some((s) => s.detections.length);
 								widths={[640, 960, 1280]}
 								sizes="(max-width: 760px) 100vw, 640px"
 								loading={i === 0 ? 'eager' : 'lazy'}
+								fetchpriority={i === 0 ? 'high' : undefined}
 							/>
 							{s.detections.map((d) => (
 								<div

@@ -21,7 +21,7 @@ const projects = await Promise.all(
 
 	<ol class="projects">
 		{
-			projects.map(({ id, data, Content }) => (
+			projects.map(({ id, data, Content }, i) => (
 				<li class="card project" id={id}>
 					<div class="no" aria-hidden="true">
 						{pad(data.no)}
@@ -40,7 +40,7 @@ const projects = await Promise.all(
 						</div>
 					</div>
 					{attachment(data.image) && (
-						<Image class="cover" src={attachment(data.image)!} alt={data.imageAlt ?? ''} width={560} />
+						<Image class="cover" src={attachment(data.image)!} alt={data.imageAlt ?? ''} width={560} loading={i === 0 ? 'eager' : 'lazy'} />
 					)}
 				</li>
 			))

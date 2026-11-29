@@ -60,7 +60,7 @@ const mark = attachment('logo-transparent.svg');
 	<section slot="hero" class="hero">
 		<HeroDetect slides={slides}>
 			<div class="title">
-				{mark && <Image class="mark" src={mark} width={480} height={480} alt="" loading="eager" />}
+				{mark && <img class="mark" src={mark.src} width="480" height="480" alt="" decoding="async" />}
 				<h1>{home.data.title}</h1>
 			</div>
 			<div class="lead">

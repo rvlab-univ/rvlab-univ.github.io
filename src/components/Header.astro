@@ -1,11 +1,12 @@
 ---
-import { Image } from 'astro:assets';
 import { LAB } from '../consts';
 import { attachment } from '../lib/attachments';
 import HeaderLink from './HeaderLink.astro';
 
 // 로고: src/content/attachments/logo-transparent.svg (투명 배경, 톱니가 회전함).
 // 검은 배경 버전 logo.svg, 탭 아이콘·공유 이미지용 logo.png 도 같은 곳에 둔다
+// SVG는 변환되지 않으므로 <Image> 대신 원본 주소를 쓴다 (첫 화면 제목 뒤 로고와 같은 파일이라 한 번만 받는다).
+// 모든 페이지 맨 위에 보이므로 lazy 로 미루지 않는다
 const logo = attachment('logo-transparent.svg');
 ---
 
@@ -14,7 +15,7 @@ const logo = attachment('logo-transparent.svg');
 		<a class="brand" href="/">
 			{
 				logo ? (
-					<Image class="logo" src={logo} width={72} height={72} alt="" />
+					<img class="logo" src={logo.src} width="36" height="36" alt="" decoding="async" />
 				) : (
 					<span class="logo" aria-hidden="true">
 						RV

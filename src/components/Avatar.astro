@@ -11,12 +11,13 @@ interface Props {
 const { name, width = 72 } = Astro.props;
 const height = Math.round((width * 4) / 3);
 const photo = memberPhoto(name);
+// 구성원 페이지 맨 위 지도교수 사진에만 쓰므로 lazy 로 미루지 않는다
 ---
 
 <div class="avatar" style={`--w: ${width}px; --h: ${height}px`}>
 	{
 		photo ? (
-			<Image src={photo} alt={`${name} 사진`} width={width * 2} height={height * 2} fit="cover" />
+			<Image src={photo} alt={`${name} 사진`} width={width * 2} height={height * 2} fit="cover" loading="eager" />
 		) : (
 			<span aria-hidden="true">{name.slice(0, 1)}</span>
 		)
