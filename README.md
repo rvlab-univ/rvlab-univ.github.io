@@ -117,6 +117,7 @@ src/
   lib/
     markdown-loader.ts  Markdown 문서를 읽어 콘텐츠 컬렉션으로 만드는 로더
     parsers.ts          문서별 해석 규칙 (제목·목록 구조 → 데이터)
+    font-css.ts         서체 @font-face 를 모든 페이지가 같이 쓰는 /fonts.css 한 파일로 (서체 설정은 astro.config.mjs)
   content.config.ts     데이터 형식(스키마)
   pages/  components/  layouts/  styles/   화면 템플릿
 .github/workflows/deploy.yml   자동 배포

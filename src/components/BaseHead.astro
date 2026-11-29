@@ -4,8 +4,9 @@
 import '../styles/global.css';
 import type { ImageMetadata } from 'astro';
 import { SITE_TITLE } from '../consts';
-import { Font, getImage } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import { attachment } from '../lib/attachments';
+import { fontCssHref } from '../lib/font-css';
 
 interface Props {
 	title: string;
@@ -20,7 +21,8 @@ const logo = attachment('logo.png');
 const { title, description, image = logo } = Astro.props;
 const favicon = logo && (await getImage({ src: logo, width: 64, height: 64, format: 'png' }));
 const touchIcon = logo && (await getImage({ src: logo, width: 180, height: 180, format: 'png' }));
-const fullTitle = title === SITE_TITLE ? title : `${title} | ${SITE_TITLE}`;
+const fontsHref = await fontCssHref();
+const fullTitle =title === SITE_TITLE ? title : `${title} | ${SITE_TITLE}`;
 ---
 
 <!-- Global Metadata -->
@@ -37,10 +39,10 @@ const fullTitle = title === SITE_TITLE ? title : `${title} | ${SITE_TITLE}`;
 />
 <meta name="generator" content={Astro.generator} />
 
-<!-- 한글 서체는 preload 하지 않는다: unicode-range 조각이 많아 전부 미리 받게 된다.
-     font-display: swap 이므로 페이지에 쓰인 글자의 조각만 필요할 때 받는다. -->
-<Font cssVariable="--font-body" />
-<Font cssVariable="--font-mono" />
+{/* 서체 @font-face 는 페이지마다 넣지 않고 캐시되는 파일 하나로 받는다 (src/lib/font-css.ts).
+    한글 서체는 preload 하지 않는다: unicode-range 조각이 많아 전부 미리 받게 된다.
+    font-display: swap 이므로 페이지에 쓰인 글자의 조각만 필요할 때 받는다. */}
+<link rel="stylesheet" href={fontsHref} />
 
 <!-- Canonical URL -->
 <link rel="canonical" href={canonicalURL} />
