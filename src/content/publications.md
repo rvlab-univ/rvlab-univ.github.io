@@ -22,8 +22,8 @@
   _Machines_, 2026 · Under Review · [paper](https://drive.google.com/file/d/1XlQR0GbvGbPwN_ryDfOeZmcqMqWHnIO9/view)
 
 - **Vision-Based Control Switching with Sensorless Force Estimation for Robotic Meat Cutting via Imitation Learning**
-  Sanghun Yoo*, Jungyu Kim*, Minjun Sung, Kyounghoon Lee, Jeonghun Kim, Hyung-Tae Seo† and Minseong Choi†
-  _Sensors_, 2026 · Under Review · [paper](https://drive.google.com/file/d/1l98ZTHaWKV7DtqrTvOlT5YbIhf1IVNK6/view) · [video](https://youtu.be/w7S2G6j_feM)
+  Sangjun Yoo*, Jungyu Kim*, Minjun Sung, Kyounghoon Lee, Jeonghun Kim, Hyung-Tae Seo† and Minseong Choi†
+  _Sensors_, 2026 · [paper](https://doi.org/10.3390/s26227262) · [video](https://youtu.be/w7S2G6j_feM)
 
 - **Weighted Center-of-Gravity and Equivariant Polar-Cartesian Representations for LiDAR Odometry and Loop Closure**
   Minyoung Lee, Minseong Choi† and Seungho Han†

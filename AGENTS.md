@@ -288,11 +288,14 @@ docker rm -f lab-site-dev     # 끄기
 
 초기 내용은 기존 구글 사이트 https://sites.google.com/view/rv-lab 에서 옮겼다. 확인이 필요한 항목:
 
-- 같은 논문의 저자 표기가 "Sangjun Yu"(홈)와 "Sanghun Yoo"(논문 목록)로 다르다. `members.md`에는 Sangjun Yu로 적혀 있다.
+- 유상준의 영문 표기는 **Sangjun Yoo**다 (Sensors 게재본 기준). 원본 사이트의 "Sangjun Yu"(홈)와
+  "Sanghun Yoo"(논문 목록)는 틀린 표기이므로 원본을 다시 옮길 때 되살리지 않는다.
 - 논문·과제의 `[paper]` 링크와 수상 증빙 링크는 원본의 Google Drive 링크를 옮겼다 (논문 25편).
   UPRuNA(영상만 있음), 국내 저널 2편, ICROS 2026 학회 논문 3편은 원본에도 paper 링크가 없다.
+  심사 중이던 논문이 게재되면 `Under Review`를 지우고 `[paper]`를 DOI 주소(`https://doi.org/…`)로 바꾼다
+  (예: 정육 절단 논문, Sensors 2026).
 - YouTube 영상은 원본 사이트에 임베드된 것을 모두 옮겼다 (연구 하이라이트, Research Statement, 과제).
-- 모집 안내의 "구글 설문지" 링크는 원본에서 주소를 찾지 못해 비어 있다.
+- 모집 안내의 "구글 설문지" 링크는 원본 첫 화면의 링크를 옮겼다 (`home.md`, `news/2026-03-15.md`).
 - 사진·그림은 구글 사이트에서 내려받아 `attachments/`에 넣었다. 다만 다음 파일은 구글 사이트에서 403(비공개)이라
   받지 못했다: 강민수·이다민·이충헌 사진, 과제 4·5·6·7 등의 일부 본문 그림.
   김도연·강근영·김형래·박철주는 원본도 기본 아바타라 사진이 없다.

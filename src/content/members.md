@@ -67,7 +67,7 @@ Assistant Professor, Kyonggi University
 - **강민수** — Sim2Real
 - **안 현** — IsaacSim-Based Data Augmentation
 - **김준규** (Jungyu Kim) — Imitation Learning
-- **유상준** (Sangjun Yu) — IsaacSim-Based Data Augmentation
+- **유상준** (Sangjun Yoo) — IsaacSim-Based Data Augmentation
 - **이다민** — Humanoids, Reinforcement Learning
 - **김도연** — Robot Vision
 - **강근영** — IsaacSim-Based Data Augmentation

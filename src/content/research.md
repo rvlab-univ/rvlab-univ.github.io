@@ -50,7 +50,7 @@ https://youtu.be/w7S2G6j_feM
 
 센서리스 힘 추정과 비전 기반 제어 전환으로 로봇 정육 절단을 모방학습
 
-> Under Review · Sangjun Yu*, Jungyu Kim*, Minjun Sung, Kyounghun Lee, Jeonghun Kim, Hyung-Tae Seo† and Minseong Choi†. "Vision-Based Control Switching with Sensorless Force Estimation for Robotic Meat Cutting via Imitation Learning", Sensors, 2026.
+> Sangjun Yoo*, Jungyu Kim*, Minjun Sung, Kyounghoon Lee, Jeonghun Kim, Hyung-Tae Seo† and Minseong Choi†. "Vision-Based Control Switching with Sensorless Force Estimation for Robotic Meat Cutting via Imitation Learning", Sensors, 2026.
 
 ## 🚗 자율주행 인지 (Autonomous Driving)
 
